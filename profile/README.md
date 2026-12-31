@@ -25,4 +25,4 @@ This is where I build databases, shared memory and tools for coding agents, and 
 - **Kozuki** is the family that carved the poneglyphs, and passed the craft down by blood.
 - **Punk Records** is Dr. Vegapunk's brain, shared by all of his satellites.
 
-I write about some of this at [vsslog.dev](https://vsslog.dev).
+I write about some of this at [vsslog.dev](https://vsslog.dev), a [blog](https://github.com/vss-island/blog) that is built with Blood too.
